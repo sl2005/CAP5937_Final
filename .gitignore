@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+key.env
+outputs/
+benchmark/results/*.json
+benchmark/results/scores/
+benchmark/TimeBlind/
+core.*
+
