@@ -8,7 +8,7 @@ This repository contains the code used for my TimeBlind challenge project work.
 - `scripts/` training, evaluation, analysis, and Slurm entrypoints
 - `benchmark/` evaluation helpers from the TimeBlind benchmark repo
 - `environment.yml` for the working environment
-- `ChallengeSummary.md` and `modelPlan.md` for project context
+- `ChallengeSummary.md` for project context
 
 ## Not included
 
